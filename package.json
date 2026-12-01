@@ -1,7 +1,7 @@
 {
   "name": "local-hunyuan3d",
-  "version": "0.1.0",
-  "description": "3D混元 · dsh-go 原生插件：调用腾讯云混元生3D（极速版 ai3d）文生3D，自动轮询下载 GLB/OBJ，供装饰游戏 / 3D 资产使用。Hunyuan3D text-to-3D native panel plugin for DSH Go.",
+  "version": "0.2.0",
+  "description": "3D混元 · dsh-go 原生插件：两种后端生成 3D 模型——①免费Space（免账号/密钥，文字→参考图→HuggingFace Hunyuan3D 白模GLB）②腾讯云混元生3D（需密钥，可PBR）。输出到 /sdcard/Download/DSH-Go/3d。",
   "private": false,
   "type": "module",
   "main": "lib/index.js",
