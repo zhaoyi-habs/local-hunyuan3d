@@ -1,0 +1,51 @@
+{
+  "name": "local-hunyuan3d",
+  "version": "0.1.0",
+  "description": "3D混元 · dsh-go 原生插件：调用腾讯云混元生3D（极速版 ai3d）文生3D，自动轮询下载 GLB/OBJ，供装饰游戏 / 3D 资产使用。Hunyuan3D text-to-3D native panel plugin for DSH Go.",
+  "private": false,
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "icon.svg",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-go",
+    "hunyuan",
+    "hunyuan3d",
+    "tencent-cloud",
+    "text-to-3d",
+    "3d",
+    "glb"
+  ],
+  "license": "MIT",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=18",
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "3D混元", "en": "Hunyuan3D" },
+    "icon": "model",
+    "contributes": {
+      "composer.tools": [
+        { "id": "hy3d-open", "label": { "zh": "3D混元", "en": "3D Gen" }, "icon": "model", "panel": "hy3d" }
+      ],
+      "panels": [
+        { "id": "hy3d", "title": { "zh": "3D混元工坊", "en": "Hunyuan3D Studio" }, "icon": "model", "placement": ["session.tab", "features", "chat.panel"] }
+      ]
+    }
+  }
+}
