@@ -1,6 +1,6 @@
 {
   "name": "local-hunyuan3d",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "3D混元 · dsh-go 原生插件：两种后端生成 3D 模型——①免费Space（免账号/密钥，文字→参考图→HuggingFace Hunyuan3D 白模GLB）②腾讯云混元生3D（需密钥，可PBR）。输出到 /sdcard/Download/DSH-Go/3d。",
   "private": false,
   "type": "module",
@@ -37,14 +37,37 @@
   },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "3D混元", "en": "Hunyuan3D" },
+    "title": {
+      "zh": "3D混元",
+      "en": "Hunyuan3D"
+    },
     "icon": "model",
     "contributes": {
       "composer.tools": [
-        { "id": "hy3d-open", "label": { "zh": "3D混元", "en": "3D Gen" }, "icon": "model", "panel": "hy3d" }
+        {
+          "id": "hy3d-open",
+          "label": {
+            "zh": "3D混元",
+            "en": "3D Gen"
+          },
+          "icon": "model",
+          "panel": "hy3d"
+        }
       ],
       "panels": [
-        { "id": "hy3d", "title": { "zh": "3D混元工坊", "en": "Hunyuan3D Studio" }, "icon": "model", "placement": ["session.tab", "features", "chat.panel"] }
+        {
+          "id": "hy3d",
+          "title": {
+            "zh": "3D混元工坊",
+            "en": "Hunyuan3D Studio"
+          },
+          "icon": "model",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ]
+        }
       ]
     }
   }
